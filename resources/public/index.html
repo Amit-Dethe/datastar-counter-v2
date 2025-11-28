@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datastar Counter (Inc/Dec/Reset)</title>
+    <script type="module" src="https://cdn.jsdelivr.net/gh/starfederation/datastar@v1.0.0-RC.6/bundles/datastar.js"></script>
+<style>
+    body { font-family: system-ui, sans-serif; text-align: center; margin-top: 4rem; }
+    #counter { font-size: 4rem; font-weight: bold; }
+    button { font-size: 1.2rem; padding: 0.8rem 1.5rem; margin: 0 0.5rem; }
+  </style>
+</head>
+<body>
+  <h1>Datastar Counter</h1>
+  <p id="counter" data-id="counter">0</p>
+
+  <div>
+    <button data-on:click="@get('/inc')">+ Increment</button>
+    <button data-on:click="@get('/dec')">- Decrement</button>
+    <button data-on:click="@get('/reset')">Reset</button>
+  </div>
+</body>
+</html>
